@@ -22,7 +22,6 @@ cd到資料夾後 gcc sum.c -o sum
 
 ### gdb
 gdb fact.o
-```
 
 gdb 指令
 
