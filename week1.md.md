@@ -17,4 +17,5 @@ pacman -S gcc
 ### 執行
 
 cd到資料夾後 gcc sum.c -o sum
+
 ./sum
