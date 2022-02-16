@@ -30,3 +30,5 @@ r: run
 n: next  (空白也行)
 p: print (p x=1 會把 x 設成 1 後再印出)
 ```
+
+### objdump -d sum.o
