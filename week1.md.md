@@ -19,3 +19,15 @@ pacman -S gcc
 cd到資料夾後 gcc sum.c -o sum
 
 ./sum
+
+### gdb
+gdb fact.o
+```
+
+gdb 指令
+
+```
+r: run
+n: next  (空白也行)
+p: print (p x=1 會把 x 設成 1 後再印出)
+```
