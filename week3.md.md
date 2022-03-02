@@ -2,6 +2,6 @@
 
 ##genenglish.c
 ```{r}
-#include "rlib.h"
-'''
+#include "rlib.h" 亂數函示庫
+```
 
