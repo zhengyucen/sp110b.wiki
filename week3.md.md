@@ -1,37 +1,15 @@
 # 第三周筆記
 
 ## genEnglish.c
-
-### 亂數函示庫
+###由以下單字組成
 ```{r}
-#include "rlib.h" 
+char* n[] = {"dog", "cat"};
+char* v[] = {"chase", "eat"};
+char* det[] = {"a", "the"};
 ```
-### 空白隔開防止黏住
+###結果
 ```{r}
-  V();
-  printf(" ");
-  NP();
+the cat chase a cat
+the dog chase the cat
+the cat eat a cat
 ```
-### 隨機取字
-```{r}
-void N() {
-  printf("%s", randSelect(n, 2));
-}
-
-void V() {
-  printf("%s", randSelect(v, 2));
-}
-
-void DET() {
-  printf("%s", randSelect(det, 2));
-}
-```
-### 使他每次執行不一樣
-```{r}
-int main() {
-  timeSeed();
-  S();
-}
-
-```
-
