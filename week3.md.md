@@ -6,4 +6,26 @@
 ```{r}
 #include "rlib.h" 
 ```
+### 隨機取
+```{r}
+void N() {
+  printf("%s", randSelect(n, 2));
+}
+
+void V() {
+  printf("%s", randSelect(v, 2));
+}
+
+void DET() {
+  printf("%s", randSelect(det, 2));
+}
+```
+### 使他每次執行不一樣
+```{r}
+int main() {
+  timeSeed();
+  S();
+}
+
+```
 
