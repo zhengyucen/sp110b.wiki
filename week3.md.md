@@ -1,6 +1,6 @@
 # 第三周筆記
 
-## genEnglish.c
+## [genEnglish.c]()
 ### 由以下單字組成
 ```{r}
 char* n[] = {"dog", "cat"};
