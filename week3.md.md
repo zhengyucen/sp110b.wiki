@@ -1,6 +1,6 @@
 # 第一周筆記
 
-## genenglish.c
+## genEnglish.c
 
 ### 亂數函示庫
 ```{r}
