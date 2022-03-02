@@ -1,13 +1,13 @@
 # 第三周筆記
 
 ## genEnglish.c
-###由以下單字組成
+### 由以下單字組成
 ```{r}
 char* n[] = {"dog", "cat"};
 char* v[] = {"chase", "eat"};
 char* det[] = {"a", "the"};
 ```
-###結果
+### 結果
 ```{r}
 the cat chase a cat
 the dog chase the cat
