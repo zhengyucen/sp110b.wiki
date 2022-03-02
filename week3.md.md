@@ -1,8 +1,8 @@
 # 第一周筆記
 
-##genenglish.c
+## genenglish.c
 
-###亂數函示庫
+### 亂數函示庫
 ```{r}
 #include "rlib.h" 
 ```
