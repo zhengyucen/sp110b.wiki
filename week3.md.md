@@ -1,6 +1,6 @@
 # 第三周筆記
 
-## [genEnglish.c]()
+## [genEnglish.c](https://github.com/zhengyucen/sp110b/blob/master/genEnglish.md)
 ### 由以下單字組成
 ```{r}
 char* n[] = {"dog", "cat"};
