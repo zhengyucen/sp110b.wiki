@@ -6,7 +6,7 @@
 ```{r}
 #include "rlib.h" 
 ```
-### 隨機取
+### 隨機取字
 ```{r}
 void N() {
   printf("%s", randSelect(n, 2));
