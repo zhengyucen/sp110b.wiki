@@ -42,4 +42,38 @@ D=D-M
 @t4
 M=D
 ```
+## [lexer.c](https://github.com/zhengyucen/sp110b/blob/master/lexer.md)
 
+### 將程式拆成一個一個token
+### 執行
+```{r}
+gcc lexer.c -o lexer 
+./lexer sum.c 
+```
+### 結果
+```{r}
+0:#
+1:include
+2:"sum.h"
+3:int
+4:main
+5:(
+6:)
+7:{
+8:int
+9:t
+10:=
+11:sum
+12:(
+13:10
+14:)
+15:;
+16:printf
+17:(
+18:"sum(10)=%d\n"
+19:,
+20:t
+21:)
+22:;
+23:}
+```
