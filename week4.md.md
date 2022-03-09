@@ -77,3 +77,61 @@ gcc lexer.c -o lexer
 22:;
 23:}
 ```
+
+## compiler
+### 因為make不能用所以直接打指令
+```{r}
+gcc -std=c99 -O0 lexer.c compiler.c main.c -o compiler
+./compiler test/while.c
+```
+### 結果
+```{r}
+========== lex ==============
+token=i
+token==
+token=1
+token=;
+token=while
+token=(
+token=i
+token=<
+token=10
+token=)
+token=i
+token==
+token=i
+token=+
+token=1
+token=;
+========== dump ==============
+0:i
+1:=
+2:1
+3:;
+4:while
+5:(
+6:i
+7:<
+8:10
+9:)
+10:i
+11:=
+12:i
+13:+
+14:1
+15:;
+============ parse =============
+t0 = 1
+i = t0
+(L0)
+t1 = i
+t2 = 10
+t3 = t1 < t2
+if not T3 goto L1
+t4 = i
+t5 = 1
+t6 = t4 + t5
+i = t6
+goto L0
+(L1)
+```
