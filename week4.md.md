@@ -1,6 +1,6 @@
 # 第四周筆記
 
-## exp0var.c
+## [exp0var.c](https://github.com/zhengyucen/sp110b/blob/master/exp0var.md)
 ### 執行
 ```{r}
 gcc exp0var.c -o exp0var  產生執行檔
