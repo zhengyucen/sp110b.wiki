@@ -28,12 +28,12 @@ exit(8) cycle = 920
 5:   printf("hello, world\n");
     1:930098     ENT  0
     3:9300A8     ADDR 0:9700A0
-    5:9300B8     PSH
-    6:9300C0     PRTF(printf)
+    5:9300B8     PSH #堆疊
+    6:9300C0     PRTF #printf
     7:9300C8     ADJ  1
 6:   return 0;
     9:9300D8     IMM  0
     B:9300E8     LEV
 7: }
-    C:9300F0     LEV(離開)
+    C:9300F0     LEV #離開
 ```
