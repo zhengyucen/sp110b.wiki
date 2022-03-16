@@ -42,14 +42,14 @@ exit(8) cycle = 920
 ## 列印目的檔 
 ### 產生目的檔
 ```{r}
-./c6 test/hello.c -o test/hello.o
+./c6 test/sum.c -o test/sum.o
 ```
 ### 可以直接執行
 ```{r}
-./c6 -r test/hello.o
+./c6 -r test/sum.o
 ```
-### 或是和上面一樣執行+執行過程
+### 執行+執行過程(結果與上方相同)
 ```{r}
-./c6 -d -r test/hello.o
+./c6 -d -r test/sum.o
 ```
-#### [老師的詳細介紹](https://github.com/ccc-c/c6/wiki/obj)
+#### [老師的目的檔詳細介紹](https://github.com/ccc-c/c6/wiki/obj)
