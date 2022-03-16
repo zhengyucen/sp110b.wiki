@@ -38,3 +38,17 @@ exit(8) cycle = 920
     C:9300F0     LEV #離開
 ```
 #### [更多高階指令介紹](https://github.com/ccc-c/c6/wiki/vm)
+
+## 列印目的檔
+### 產生目的檔
+```{r}
+./c6 test/hello.c -o test/hello.o
+```
+### 可以直接執行
+```{r}
+./c6 -r test/hello.o
+```
+### 或是和上面一樣執行+執行過程
+```{r}
+./c6 -d -r test/hello.o
+```
