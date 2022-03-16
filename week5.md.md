@@ -39,7 +39,7 @@ exit(8) cycle = 920
 ```
 #### [更多高階指令介紹](https://github.com/ccc-c/c6/wiki/vm)
 
-## 列印目的檔
+## 列印目的檔 
 ### 產生目的檔
 ```{r}
 ./c6 test/hello.c -o test/hello.o
@@ -52,3 +52,4 @@ exit(8) cycle = 920
 ```{r}
 ./c6 -d -r test/hello.o
 ```
+#### [老師的詳細介紹](https://github.com/ccc-c/c6/wiki/obj)
