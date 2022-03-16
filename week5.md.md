@@ -37,3 +37,4 @@ exit(8) cycle = 920
 7: }
     C:9300F0     LEV #離開
 ```
+#### [更多高階指令介紹](https://github.com/ccc-c/c6/wiki/vm)
