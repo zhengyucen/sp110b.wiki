@@ -1,0 +1,39 @@
+# 第五周筆記
+
+## c6 網址:(https://github.com/ccc-c/c6)
+
+### 編譯成執行檔
+```{r}
+gcc -w c6.c -o c6
+```
+### 使用方法
+```{r}
+./c6 test/fib.c  
+```
+### 結果
+```{r}
+f(7)=13
+exit(8) cycle = 920
+```
+### 印出執行過程
+```{r}
+./c6 -s test/hello.c
+```
+### 結果
+```{r}
+1: #include <stdio.h>
+2: 
+3: int main()
+4: {
+5:   printf("hello, world\n");
+    1:930098     ENT  0
+    3:9300A8     ADDR 0:9700A0
+    5:9300B8     PSH
+    6:9300C0     PRTF(printf)
+    7:9300C8     ADJ  1
+6:   return 0;
+    9:9300D8     IMM  0
+    B:9300E8     LEV
+7: }
+    C:9300F0     LEV(離開)
+```
