@@ -20,12 +20,13 @@ gcc -S --verbose-asm foobar.c -o foobar_mac.s
 ```
 ### 05-asm/02-gnu內的.s檔看組合語言語法
 
+
+## 目的檔 (objdump)
+
 ### 只編譯不連結
 ```{r}
 gcc -c add.c -o add.o
 ```
-
-## 目的檔 (objdump)
 #### objdump 是在類 Unix 作業系統上顯示關於目的檔的各種資訊的命令行程式
 ### 反組譯目的檔
 
