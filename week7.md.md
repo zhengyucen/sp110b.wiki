@@ -22,22 +22,14 @@ wsl> gcc svd1.c -o svd1 -lgsl
 wsl> ./svd1
 ```
 
-### 產生.s檔更詳細的列出
+### msys2安裝sqlite
 ```{r}
-gcc -S --verbose-asm foobar.c -o foobar_mac.s
+pacman -S mingw-w64-x86_64-sqlite3
 ```
-### 05-asm/02-gnu內的.s檔看組合語言語法
-
-
-## 目的檔 (objdump)
-
-### 只編譯不連結
+### 執行
 ```{r}
-gcc -c add.c -o add.o
+pkg-config --cflags sqlite3 -I/mingw64/include
 ```
-#### objdump 是在類 Unix 作業系統上顯示關於目的檔的各種資訊的命令行程式
-### 反組譯目的檔
-
 ```{r}
-objdump -d add.o
+pkg-config --libs sqlite3 -L/mingw64/lib -lsqlite3 -lz
 ```
