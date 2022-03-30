@@ -25,6 +25,8 @@ wsl> ./svd1
 ### msys2安裝sqlite
 ```{r}
 pacman -S mingw-w64-x86_64-sqlite3
+pkg-config --cflags sqlite3
+pkg-config --libs sqlite3
 ```
 ### 執行
 ```{r}
@@ -32,4 +34,28 @@ pacman -S mingw-w64-x86_64-sqlite3
 ```
 ```{r}
 ./sqlite_read
+```
+### 執行
+```{r}
+./build.sh curl1
+```
+```{r}
+./sqlite_read
+```
+### make在msys2
+### make安裝
+```{r}
+pacman -S make
+```
+### 執行(先ls到資料夾後make)
+### 結果
+```{r}
+gcc -std=c99 -O0 sum.c main.c -o run
+```
+```{r}
+gcc -std=c99 -O0 -c sum.c -o sum.o
+ar -r libstat.a sum.o
+ar: creating libstat.a
+gcc -std=c99 -O0 -c main.c -o main.o
+gcc -std=c99 -O0 libstat.a main.o -L ./ -lstat -o run
 ```
