@@ -59,3 +59,12 @@ ar: creating libstat.a
 gcc -std=c99 -O0 -c main.c -o main.o
 gcc -std=c99 -O0 libstat.a main.o -L ./ -lstat -o run
 ```
+### msys2安裝cmake
+```{r}
+cd A-hello-cmake/
+mkdir build && cd build
+cmake ..
+ninja
+./hello_cmake
+```
+#### 失敗>直接cmake ..會找不到ninja,額外安裝ninja後,出現 C compiler錯誤
