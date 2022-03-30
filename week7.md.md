@@ -2,7 +2,11 @@
 
 ## 組合語言
 
-### 編譯成執行檔
+### 執行
+```{r}
+gcc svd1.c -o svd1
+```
+### 結果
 ```{r}
 svd1.c:6:10: fatal error: gsl/gsl_math.h: No such file or directory
  #include <gsl/gsl_math.h>
