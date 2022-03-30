@@ -28,8 +28,8 @@ pacman -S mingw-w64-x86_64-sqlite3
 ```
 ### 執行
 ```{r}
-pkg-config --cflags sqlite3 -I/mingw64/include
+./sqlite_write
 ```
 ```{r}
-pkg-config --libs sqlite3 -L/mingw64/lib -lsqlite3 -lz
+./sqlite_read
 ```
