@@ -49,7 +49,7 @@ George
 gcc race.c -o race
 ./race
 ```
-### 結果
+### 結果(非0代表有競爭情況)
 ```{r}
 counter=4570963
 ```
