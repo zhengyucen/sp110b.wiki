@@ -19,3 +19,22 @@ ps
 ```{r}
 kill + 行程代碼
 ```
+
+### thread(兩個執行緒)
+```{r}
+gcc georgeMary.c -o georgeMary 
+./georgeMary
+```
+### 結果
+george一秒一次
+mary 2秒一次
+```{r}
+George
+----------------
+Mary
+George
+----------------
+George
+----------------
+Mary
+```
