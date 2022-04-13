@@ -39,3 +39,7 @@ George
 Mary
 George
 ```
+### 行程代碼(linux)
+```{r}
+./georgeMary &
+```
