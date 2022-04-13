@@ -44,7 +44,7 @@ George
 ./georgeMary &
 ```
 
-### 行程代碼(linux)
+### 行程代碼
 ```{r}
 gcc race.c -o race
 ./race
@@ -58,4 +58,12 @@ counter=4254466
 ```
 ```{r}
 counter=-3411833
+```
+### 行程代碼(加了互斥鎖)
+```{r}
+gcc norace.c -o norace
+./norace
+```
+```{r}
+counter=0
 ```
