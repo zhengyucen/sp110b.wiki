@@ -79,3 +79,22 @@ A lock x
 B lock y
 ```
 ![image](https://user-images.githubusercontent.com/71420164/163119321-469c502b-642e-4d3e-83bf-5e805d6fb58e.png)
+
+## 生產者消費者
+```{r}
+gcc -w producerConsumer.c -o producerConsumer 
+./producerConsumer
+```
+### 結果
+```{r}
+Consumer 1 Just consumed item 1174 from slot 2
+Producer 2. Put 1181 in slot 9
+incremented in!
+Consumer 3 Just consumed item 1175 from slot 3
+Producer 0. Put 1182 in slot 0
+incremented in!
+.
+.
+```
+## 哲學家進餐問題
+![image](https://user-images.githubusercontent.com/71420164/163120913-d13e3a7c-ee60-450f-b1c0-00bbcf3c31b6.png)
