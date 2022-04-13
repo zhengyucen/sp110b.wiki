@@ -59,7 +59,7 @@ counter=4254466
 ```{r}
 counter=-3411833
 ```
-### 行程代碼(加了互斥鎖)
+### 行程代碼(加了互斥鎖鎖定)
 ```{r}
 gcc norace.c -o norace
 ./norace
