@@ -9,7 +9,7 @@
 ```
 ### 結果
 無窮迴圈(ctrl+c跳出)
-
+## 行程
 ### 查看行程
 ```{r}
 ps
@@ -19,7 +19,7 @@ ps
 ```{r}
 kill + 行程代碼
 ```
-
+## thread
 ### thread(兩個執行緒)
 ```{r}
 gcc georgeMary.c -o georgeMary 
