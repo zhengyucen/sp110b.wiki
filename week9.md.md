@@ -68,3 +68,13 @@ gcc norace.c -o norace
 ```{r}
 counter=0
 ```
+### 死結(deadlock)
+```{r}
+gcc deadlock.c -o deadlock
+./deadlock
+```
+### 結果(中間進入死結無法完整輸出訊息)
+```{r}
+A lock x
+B lock y
+```
