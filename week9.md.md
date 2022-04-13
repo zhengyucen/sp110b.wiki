@@ -64,6 +64,7 @@ counter=-3411833
 gcc norace.c -o norace
 ./norace
 ```
+### 結果
 ```{r}
 counter=0
 ```
