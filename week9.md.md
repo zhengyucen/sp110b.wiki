@@ -43,3 +43,19 @@ George
 ```{r}
 ./georgeMary &
 ```
+
+### 行程代碼(linux)
+```{r}
+gcc race.c -o race
+./race
+```
+### 結果
+```{r}
+counter=4570963
+```
+```{r}
+counter=4254466
+```
+```{r}
+counter=-3411833
+```
