@@ -32,3 +32,30 @@ function sqrt(x) {
     return sqrt_iter(1);
 }
 ```
+### 遞迴式迴圈  
+```{r}
+deno run 03_factorial.js
+```
+### 結果
+```{r}
+factorial(6)= 720
+```
+### 程式
+```{r}
+function factorial(n) {
+    return n === 1
+    ? 1
+    : n * factorial(n - 1);
+}
+```
+### 將所有東西定義為函數(+1-1)
+```{r}
+function inc(n) { return n+1 }
+function dec(n) { return n-1 }
+```
+### a-1+b+1(?
+```{r}
+function plus(a, b) {
+    return a === 0 ? b : plus(dec(a), inc(b));
+}
+```
