@@ -6,5 +6,12 @@
 
 #### [平方根](https://github.com/cccbook/sicpjs/blob/master/ch01/02_sqrt.js)
 ```{r}
-gcc svd1.c -o svd1
+deno run 02_sqrt.js
+```
+
+```{r}
+sqrt(9)= 3.00009155413138
+sqrt(100 + 37)= 11.704699917758145
+sqrt(sqrt(2) + sqrt(3))= 1.7739279023207892
+square(sqrt(1000))= 1000.000369924366
 ```
