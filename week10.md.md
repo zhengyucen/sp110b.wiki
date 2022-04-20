@@ -99,3 +99,9 @@ m==0?a
     :m==1?b
     :erro
 ```
+### return
+```{r}
+return (m) => m(x,y)
+
+return function(m){return m(x,y)}
+```
