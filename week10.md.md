@@ -90,3 +90,12 @@ tail(x)= 2
 head(head(z))= 1
 head(tail(z))= 3
 ```
+### cond?a:b
+```{r}
+if(cond) return a else b
+```
+```{r}
+m==0?a
+    :m==1?b
+    :erro
+```
