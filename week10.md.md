@@ -69,3 +69,4 @@ deno run 06_change.js
 
 count_change(100)= 292
 ```
+### 07_expt 3種寫n次方程式
