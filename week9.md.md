@@ -80,7 +80,7 @@ B lock y
 ```
 ![image](https://user-images.githubusercontent.com/71420164/163119321-469c502b-642e-4d3e-83bf-5e805d6fb58e.png)
 
-[圖片來源](https://user-images.githubusercontent.com/71420164/163119321-469c502b-642e-4d3e-83bf-5e805d6fb58e.png)
+[圖片來源](https://kknews.cc/tech/jkylnzp.html)
 
 ## 生產者消費者
 ```{r}
@@ -100,3 +100,4 @@ incremented in!
 ```
 ## 哲學家進餐問題
 ![image](https://user-images.githubusercontent.com/71420164/163120913-d13e3a7c-ee60-450f-b1c0-00bbcf3c31b6.png)
+[圖片來源](https://kknews.cc/tech/jkylnzp.html)
