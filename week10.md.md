@@ -51,7 +51,7 @@ function factorial(n) {
 function inc(n) { return n+1 }
 function dec(n) { return n-1 }
 ```
-### a-1+b+1(?
+### a+b=a-1+b+1
 ```{r}
 function plus(a, b) {
     return a === 0 ? b : plus(dec(a), inc(b));
