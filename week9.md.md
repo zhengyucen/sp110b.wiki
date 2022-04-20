@@ -80,6 +80,8 @@ B lock y
 ```
 ![image](https://user-images.githubusercontent.com/71420164/163119321-469c502b-642e-4d3e-83bf-5e805d6fb58e.png)
 
+[圖片來源](https://user-images.githubusercontent.com/71420164/163119321-469c502b-642e-4d3e-83bf-5e805d6fb58e.png)
+
 ## 生產者消費者
 ```{r}
 gcc -w producerConsumer.c -o producerConsumer 
