@@ -1,6 +1,6 @@
 # 第十周筆記
 
-## 組合語言
+## js(sicpjs)[https://github.com/cccbook/sicpjs/tree/master/ch01]
 
 ### 執行
 ```{r}
