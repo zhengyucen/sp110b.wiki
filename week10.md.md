@@ -64,3 +64,8 @@ deno run 04_plus.js
 plus(3,2)= 5
 ```
 ### 湊成100元的零錢(06_change.js)
+```{r}
+deno run 06_change.js
+
+count_change(100)= 292
+```
