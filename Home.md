@@ -17,3 +17,5 @@
 *[第十周](week10.md)
 
 *[作業](HW.md)
+
+### 程式來源大多為[陳鍾誠老師的sp](https://gitlab.com/ccc110/sp/)
