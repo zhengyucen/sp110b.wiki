@@ -35,9 +35,7 @@ function sqrt(x) {
 ### 遞迴式迴圈  
 ```{r}
 deno run 03_factorial.js
-```
-### 結果
-```{r}
+
 factorial(6)= 720
 ```
 ### 程式
