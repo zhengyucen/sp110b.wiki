@@ -59,3 +59,9 @@ function plus(a, b) {
     return a === 0 ? b : plus(dec(a), inc(b));
 }
 ```
+### 執行and成果
+```{r}
+deno run 04_plus.js
+
+plus(3,2)= 5
+```
