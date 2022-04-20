@@ -18,4 +18,4 @@
 
 *[作業](HW.md)
 
-### 程式來源大多為[陳鍾誠老師的sp](https://gitlab.com/ccc110/sp/)
+### 程式來源大多為[陳鍾誠老師的sp](https://gitlab.com/ccc110/sp/) ,個別的會另外標記
