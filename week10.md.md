@@ -4,14 +4,31 @@
 
 ### 只有使用遞迴來進行運算(沒用迴圈)
 
-#### [平方根](https://github.com/cccbook/sicpjs/blob/master/ch01/02_sqrt.js)
+### [平方根](https://github.com/cccbook/sicpjs/blob/master/ch01/02_sqrt.js)
 ```{r}
 deno run 02_sqrt.js
 ```
-#### 結果
+### 結果
 ```{r}
 sqrt(9)= 3.00009155413138
 sqrt(100 + 37)= 11.704699917758145
 sqrt(sqrt(2) + sqrt(3))= 1.7739279023207892
 square(sqrt(1000))= 1000.000369924366
+```
+### 函數寫在函數內就只有該函數能用
+```{r}
+function sqrt(x) {
+    function is_good_enough(guess) {
+    return abs(square(guess) - x) < 0.001;
+    }
+    function improve(guess) {
+    return average(guess, x / guess);
+    }
+    function sqrt_iter(guess) {
+    return is_good_enough(guess)
+    ? guess
+    : sqrt_iter(improve(guess));
+    }
+    return sqrt_iter(1);
+}
 ```
