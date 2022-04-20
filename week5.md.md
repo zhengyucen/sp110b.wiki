@@ -57,5 +57,3 @@ exit(8) cycle = 920
 #### 程式來源:
 
 #### [c6](https://github.com/ccc-c/c6)
-
-#### [陳鍾誠老師的]()
