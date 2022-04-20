@@ -80,7 +80,7 @@ B lock y
 ```
 ![image](https://user-images.githubusercontent.com/71420164/163119321-469c502b-642e-4d3e-83bf-5e805d6fb58e.png)
 
-[圖片來源](https://kknews.cc/tech/jkylnzp.html)
+[圖片來源](https://medium.com/%E7%A8%8B%E5%BC%8F%E4%BA%BA%E6%9C%88%E5%88%8A/%E6%AD%BB%E7%B5%90%E7%9A%84c%E8%AA%9E%E8%A8%80%E7%AF%84%E4%BE%8B-95041600e2ad)
 
 ## 生產者消費者
 ```{r}
