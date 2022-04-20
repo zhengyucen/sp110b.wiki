@@ -72,3 +72,12 @@ count_change(100)= 292
 #### 07_expt 3種寫n次方程式
 #### 08_prime 找質數
 #### 10_serch 二分搜尋法
+### 不動點定理
+#### 至少有一個點讓 F(X)=X
+```{r}
+deno run 11_fixpoint.js
+
+fixed_point(math_cos, 1)= 0.7390822985224023
+fixed_point(y => math_sin(y) + math_cos(y), 1)= 1.2587315962971173
+sqrt(2)= 1.4142135623746899
+```
