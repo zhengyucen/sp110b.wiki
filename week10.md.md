@@ -81,3 +81,12 @@ fixed_point(math_cos, 1)= 0.7390822985224023
 fixed_point(y => math_sin(y) + math_cos(y), 1)= 1.2587315962971173
 sqrt(2)= 1.4142135623746899
 ```
+### pair
+```{r}
+deno run pair_test.js
+
+head(x)= 1
+tail(x)= 2      
+head(head(z))= 1
+head(tail(z))= 3
+```
