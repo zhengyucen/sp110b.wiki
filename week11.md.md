@@ -62,8 +62,19 @@ B lock y
 ```
 ### 詳情請看[week9](https://github.com/zhengyucen/sp110b/wiki/week9.md)
 
-### forever.c(一直跑)
+### forever.c(一直跑,每執行一次多一個行程)
 ```{r}
 gcc forever.c -o forever
 ./forever
+```
+
+### fork.c(要在msys2上跑)
+```{r}
+gcc fork1.c
+./a
+ 
+1918  : Hello world!
+1920  : Hello world!
+1919  : Hello world!
+1921  : Hello world!
 ```
