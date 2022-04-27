@@ -128,3 +128,39 @@ total 65
 drwxr-xr-x 1 user user     0 Mar 23 14:35 backup
 -rw-r--r-- 1 user user   185 Mar 23 14:35 execvp1.c
 ```
+### 04-system
+#### system1.c(要在msys2上跑)
+```{r}
+gcc system1.c
+./a
+ 
+total 67
+-rwxr-xr-x 1 user user 62223 Apr 27 15:45 a.exe
+-rw-r--r-- 1 user user   274 Mar 23 14:35 mysystem0.c
+-rw-r--r-- 1 user user   351 Mar 23 14:35 mysystem1.c
+-rw-r--r-- 1 user user   106 Mar 23 14:35 system1.c
+main end!
+```
+#### mysystem0.c(要在msys2上跑)
+```{r}
+gcc system0.c
+./a
+ 
+total 67
+-rwxr-xr-x 1 user user 62241 Apr 27 15:46 a.exe
+-rw-r--r-- 1 user user   274 Mar 23 14:35 mysystem0.c
+-rw-r--r-- 1 user user   351 Mar 23 14:35 mysystem1.c
+-rw-r--r-- 1 user user   106 Mar 23 14:35 system1.c
+```
+#### mysystem1.c(要在msys2上跑)
+```{r}
+gcc system1.c
+./a
+ 
+total 67
+-rwxr-xr-x 1 user user 62623 Apr 27 15:47 a.exe
+-rw-r--r-- 1 user user   274 Mar 23 14:35 mysystem0.c
+-rw-r--r-- 1 user user   351 Mar 23 14:35 mysystem1.c
+-rw-r--r-- 1 user user   106 Mar 23 14:35 system1.c
+main end!
+```
