@@ -117,7 +117,7 @@ gcc fork2.c
 1955 : I am child!
 ```
 ### 03-exec
-#### fork2.c(要在msys2上跑)
+#### execvp1.c(要在msys2上跑)
 ```{r}
 gcc execvp1.c
 ./a
