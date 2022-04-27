@@ -59,3 +59,4 @@ gcc deadlock.c -lpthread
 A lock x
 B lock y
 ```
+### 詳情請看(week9)[https://github.com/zhengyucen/sp110b/wiki/week9.md]
