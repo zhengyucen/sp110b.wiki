@@ -22,7 +22,7 @@ gcc race.c -lpthread
 
 counter=-6881137
 ```
-#### 解釋
+### 解釋
 ```{r}
 c=c+1>R1=C
      >R1=R1+1
@@ -33,11 +33,22 @@ c=c-1>R1=C
 
 共用變數交錯執行就會導致不等於0
 ```
-#### 防止競爭(norace.c)
+### 防止競爭(norace.c)
 ```{r}
 pthread_mutex_t mutex1 = PTHREAD_MUTEX_INITIALIZER;
+
+#互斥鎖
 # 先鎖定再解鎖,可以確保不被同時加減
+
 pthread_mutex_lock( &mutex1 );
 counter = counter + 1;
 pthread_mutex_unlock( &mutex1 );
+```
+
+### 防止競爭實作(norace.c)
+```{r}
+gcc norace.c -lpthread
+./a.exe
+
+counter=0
 ```
