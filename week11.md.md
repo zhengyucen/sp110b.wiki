@@ -68,7 +68,7 @@ gcc forever.c -o forever
 ./forever
 ```
 
-### fork1.c(要在msys2上跑)
+#### fork1.c(要在msys2上跑)
 ```{r}
 gcc fork1.c
 ./a
@@ -78,7 +78,7 @@ gcc fork1.c
 1919  : Hello world!
 1921  : Hello world!
 ```
-### fork2.c(要在msys2上跑)
+#### fork2.c(要在msys2上跑)
 ```{r}
 gcc fork2.c
 ./a
@@ -92,7 +92,7 @@ gcc fork2.c
 1936  : Hello world!
 ```
 
-### fork3.c(要在msys2上跑)
+#### fork3.c(要在msys2上跑)
 ```{r}
 gcc fork3.c
 ./a
