@@ -44,11 +44,18 @@ pthread_mutex_lock( &mutex1 );
 counter = counter + 1;
 pthread_mutex_unlock( &mutex1 );
 ```
-
 ### 防止競爭實作(norace.c)
 ```{r}
 gcc norace.c -lpthread
 ./a.exe
 
 counter=0
+```
+### 死結
+```{r}
+gcc deadlock.c -lpthread
+./a.exe
+
+A lock x
+B lock y
 ```
