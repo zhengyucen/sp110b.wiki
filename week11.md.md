@@ -91,3 +91,17 @@ gcc fork2.c
 1935  : Hello world!
 1936  : Hello world!
 ```
+
+### fork3.c(要在msys2上跑)
+```{r}
+gcc fork3.c
+./a
+ 
+1943  : enter
+1943  : after 1st fork
+1944  : after 1st fork
+1944  : Hello world!
+1943  : Hello world!
+1946  : Hello world!
+1945  : Hello world!
+```
