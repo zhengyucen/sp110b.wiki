@@ -67,7 +67,7 @@ B lock y
 gcc forever.c -o forever
 ./forever
 ```
-
+### 01-basic
 #### fork1.c(要在msys2上跑)
 ```{r}
 gcc fork1.c
@@ -104,4 +104,27 @@ gcc fork3.c
 1943  : Hello world!
 1946  : Hello world!
 1945  : Hello world!
+```
+### 02-child
+#### fork2.c(要在msys2上跑)
+```{r}
+gcc fork2.c
+./a
+ 
+1953 : I am parent!
+1956 : I am child!
+1954 : I am parent!
+1955 : I am child!
+```
+### 03-exec
+#### fork2.c(要在msys2上跑)
+```{r}
+gcc execvp1.c
+./a
+ 
+execvp():before
+total 65
+-rwxr-xr-x 1 user user 62735 Apr 27 15:41 a.exe
+drwxr-xr-x 1 user user     0 Mar 23 14:35 backup
+-rw-r--r-- 1 user user   185 Mar 23 14:35 execvp1.c
 ```
