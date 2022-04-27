@@ -9,11 +9,12 @@ gcc georgeMary.c -lpthread
 ```
 ### 加上&能丟到背景執行
 ```{r}
-./a.exe&
+./a.exe &
 ```
-### 加上&能丟到背景執行
+### 刪除
 ```{r}
-./a.exe&
+ps找到行程後
+kill掉
 ```
 ### thread競爭
 ```{r}
@@ -60,3 +61,9 @@ A lock x
 B lock y
 ```
 ### 詳情請看[week9](https://github.com/zhengyucen/sp110b/wiki/week9.md)
+
+### forever.c(一直跑)
+```{r}
+gcc forever.c -o forever
+./forever
+```
