@@ -57,7 +57,7 @@ Wed May 04 15:19:57 2022
 Wed May 04 15:19:58 2022
 Wed May 04 15:19:59 2022
 ```
-### client.c(server將時間傳給client 需要再兩個msys內執行)
+### client.c(server將時間傳給client)p.s:需要在兩個msys內執行
 ```{r}
 make
 機器1:./server
