@@ -65,3 +65,19 @@ make
 
 Wed May  4 15:26:53 2022
 ```
+### telnet1.c(遠端操控server)p.s:需要在兩個msys內執行
+```{r}
+make
+機器1:./server
+機器2:./client
+
+connect to server 127.0.0.1 success!
+127.0.0.1 $ ls
+cmd=ls
+Makefile
+README.md
+client.c
+client.exe
+server.c
+server.exe
+```
