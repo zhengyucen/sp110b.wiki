@@ -20,3 +20,48 @@ d
 d
 d
 ```
+### fecho1.c(將a讀入輸出到b,再將ab印出來)
+```{r}
+gcc fecho1.c -o fecho1
+./fecho1
+```
+### stderr1.c
+```{r}
+gcc stderr1.c -o stderr1
+./stderr1
+
+Some message!
+Warning: xxx
+Error: yyy
+```
+### stderr2.c
+```{r}
+gcc stderr2.c -o stderr2
+./stderr2
+(印到log.txt內)
+```
+### myshell.c
+```{r}
+gcc myshell.c -o myshell
+./myshell
+
+myshell:D:\sp\sp\09-posix\05-myshell\v1 $ 
+```
+### time.c
+```{r}
+gcc time.c -o time
+./time
+
+Wed May 04 15:19:56 2022
+Wed May 04 15:19:57 2022
+Wed May 04 15:19:58 2022
+Wed May 04 15:19:59 2022
+```
+### client.c(server將時間傳給client 需要再兩個msys內執行)
+```{r}
+make
+機器1:./server
+機器2:./client
+
+Wed May  4 15:26:53 2022
+```
