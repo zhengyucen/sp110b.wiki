@@ -13,8 +13,22 @@ Server started at port: 8080
 ```
 ### 05-http head(msys2)
 ```{r}
-make
 ./headWebServer
 (頁面和hello相同,但在server能看到header)
 ```
 ![image](https://user-images.githubusercontent.com/71420164/167779799-3512ed15-bd66-4dbc-bacc-cff4d14209bc.png)
+
+### 05-http html(msys2)
+```{r}
+./htmlServer
+(不能在根目錄了 網址http://localhost:8080/hello.html)
+```
+### 05-http html(msys2)
+```{r}
+./htmlThreadServer
+
+server端回應多了
+path=/hello.html
+path contain .htm
+responseFile:fpath=./web/hello.html
+```
