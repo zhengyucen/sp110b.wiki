@@ -32,3 +32,17 @@ path=/hello.html
 path contain .htm
 responseFile:fpath=./web/hello.html
 ```
+### 06-crawler download(msys2)
+```{r}
+make
+./download
+
+抓取網頁放到page內(msys2上失敗會卡住)
+```
+### 06-crawler crawSeq(msys2)
+```{r}
+make
+./crawSeq
+
+抓取多個網頁放到page內(msys2上失敗會卡住)
+```
