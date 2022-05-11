@@ -16,7 +16,5 @@ Server started at port: 8080
 make
 ./headWebServer
 (頁面和hello相同,但在server能看到header)
-
-![image](https://user-images.githubusercontent.com/71420164/167779799-3512ed15-bd66-4dbc-bacc-cff4d14209bc.png)
-
 ```
+![image](https://user-images.githubusercontent.com/71420164/167779799-3512ed15-bd66-4dbc-bacc-cff4d14209bc.png)
