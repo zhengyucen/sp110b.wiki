@@ -3,11 +3,10 @@
 # 郵件系統
 
 #### 之前舊有嘗試python使用郵件系統並成功,但因為google政策改變導致原本的使用方法會發生錯誤
-#### 所以找了解決方法和新的寫法
+#### 所以找了解決方法並使用
 
-### 成功畫面
-![image](https://user-images.githubusercontent.com/71420164/173776159-8822cf3c-8b6a-41ae-a15b-d9b714316989.png)
 
+#### flask內建的mail
 ```{r}
 from flask import Flask
 from flask_mail import Mail, Message
@@ -18,7 +17,7 @@ mail= Mail(app)
 app.config['MAIL_SERVER']='smtp.gmail.com'
 app.config['MAIL_PORT'] = 465
 app.config['MAIL_USERNAME'] = 'lol667980@gmail.com'
-app.config['MAIL_PASSWORD'] = 'pybtkizahdzyhwpi'
+app.config['MAIL_PASSWORD'] = '16碼安全碼'
 app.config['MAIL_USE_TLS'] = False
 app.config['MAIL_USE_SSL'] = True
 mail = Mail(app)
@@ -33,4 +32,36 @@ def index():
 if __name__ == '__main__':
    app.run()
 ```
-#### 這次是使用flask-mail進行寄送,主要是在密碼部分
+### 成功畫面
+![image](https://user-images.githubusercontent.com/71420164/173776159-8822cf3c-8b6a-41ae-a15b-d9b714316989.png)
+
+#### email.message+smtplib
+```{r}
+import email.message
+import smtplib
+
+msgg=email.message.EmailMessage()
+msgg["From"]="lol6679800@gmail.com"
+msgg["To"]="zxc110810@gmail.com"
+msgg["Subject"]="測試"
+msgg.set_content("測試成功")
+server=smtplib.SMTP_SSL("smtp.gmail.com",465)
+server.login("lol667980@gmail.com","16碼安全碼")
+server.send_message(msgg)
+server.close()
+```
+### 成功畫面
+![image](https://user-images.githubusercontent.com/71420164/173777541-ce69b61c-002e-4160-9bdb-668f049ad8f7.png)
+
+#### 密碼部分因為安全疑慮所以就不附在程式碼中
+
+#### 原本的做法google不支援
+![image](https://user-images.githubusercontent.com/71420164/173783248-8e12acb3-8364-44ea-9441-9fa0bab44d41.png)
+
+#### 新的做法:設定應用程式密碼
+#### 前往Google 帳戶。
+     選取 [安全性]。
+     選取「登入 Google」底下的 [應用程式密碼]。需要登入。
+     選擇底部的 [選取應用程式] 並選擇mail 下一步 選擇 wimdows  下一步 選取 [產生]。
+     應用程式密碼是指裝置上黃色列中的 16 位數代碼。
+     
