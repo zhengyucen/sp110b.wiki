@@ -41,12 +41,12 @@ import email.message
 import smtplib
 
 msgg=email.message.EmailMessage()
-msgg["From"]="lol6679800@gmail.com"
-msgg["To"]="zxc110810@gmail.com"
-msgg["Subject"]="測試"
+msgg["From"]="lol6679800@gmail.com" # 寄件帳號
+msgg["To"]="zxc110810@gmail.com"    # 收件帳號
+msgg["Subject"]="測試"              # 主旨
 msgg.set_content("測試成功")
-server=smtplib.SMTP_SSL("smtp.gmail.com",465)
-server.login("lol667980@gmail.com","16碼安全碼")
+server=smtplib.SMTP_SSL("smtp.gmail.com",465)   #ssl連線
+server.login("lol667980@gmail.com","16碼安全碼") #寄件帳號密碼
 server.send_message(msgg)
 server.close()
 ```
