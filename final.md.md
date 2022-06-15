@@ -2,11 +2,11 @@
 
 # 郵件系統
 
-#### 之前舊有嘗試python使用郵件系統並成功,但因為google政策改變導致原本的使用方法會發生錯誤
+#### 之前就有嘗試python使用郵件系統並成功,但因為google政策改變導致原本的使用方法會發生錯誤
 #### 所以找了解決方法並使用
 
 
-#### flask內建的mail
+### flask內建的mail
 ```{r}
 from flask import Flask
 from flask_mail import Mail, Message
@@ -35,7 +35,7 @@ if __name__ == '__main__':
 ### 成功畫面
 ![image](https://user-images.githubusercontent.com/71420164/173776159-8822cf3c-8b6a-41ae-a15b-d9b714316989.png)
 
-#### email.message+smtplib
+### email.message+smtplib
 ```{r}
 import email.message
 import smtplib
