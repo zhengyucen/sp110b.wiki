@@ -55,7 +55,7 @@ server.close()
 
 #### 密碼部分因為安全疑慮所以就不附在程式碼中
 
-#### 原本的做法google不支援
+### 原本的做法google不支援
 ![image](https://user-images.githubusercontent.com/71420164/173783248-8e12acb3-8364-44ea-9441-9fa0bab44d41.png)
 
 #### 新的做法:設定應用程式密碼
